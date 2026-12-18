@@ -66,10 +66,10 @@ The recurring signal and its supporting checks make TIC 38515255 a compelling pl
 ![Seven-window stacked transit](assets/tic-38515255-transit-candidate/fold.png)
 *Figure 1. Seven clean windows stacked in 30-minute bins with the transit model.*
 
-![Individual transit windows](assets/tic-38515255-transit-candidate/events.png)
+![Individual transit windows](assets/tic-38515255-transit-candidate/events.jpg)
 *Figure 2. Individual windows, including flagged Sector 12 and gap-affected Sector 64.*
 
-![Difference-image localization](assets/tic-38515255-transit-candidate/localization.png)
+![Difference-image localization](assets/tic-38515255-transit-candidate/localization.jpg)
 *Figure 3. Difference-image localization and comparisons with catalogued neighbors. A closer unresolved blend remains possible.*
 
 ![Period search and null trials](assets/tic-38515255-transit-candidate/search.png)
@@ -78,7 +78,7 @@ The recurring signal and its supporting checks make TIC 38515255 a compelling pl
 ![Stellar motion constraints](assets/tic-38515255-transit-candidate/dynamics.png)
 *Figure 5. Gaia and GALAH stellar-motion constraints.*
 
-![Archival sky images](assets/tic-38515255-transit-candidate/fields.png)
+![Archival sky images](assets/tic-38515255-transit-candidate/fields.jpg)
 *Figure 6. Archival field images; an inner unresolved blend is not ruled out.*
 
 ## Provenance and reproducibility
