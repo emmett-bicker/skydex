@@ -23,13 +23,13 @@ reported_to: "Zenodo working paper v2: https://doi.org/10.5281/zenodo.25361576"
 We found a potential habitable planet candidate around TIC 38515255. A repeating roughly 142.79-day dip in public TESS light curves, consistent depths across reductions, and localization compatible with the target support the candidate. It is still a candidate: a close blend or correlated stellar variability remains possible, and habitability is unmeasured. High-resolution imaging and a fresh transit observation around 18 March 2027 could help verify it.
 
 ## Introduction
-(1/4) Astronomers have found thousands of planets around other stars, but only 45 are potentially habitable. Using 6.3 Astra, I found a candidate Earth-sized exoplanet in the habitable zone hidden in public telescope data.
+Astronomers have found thousands of planets around other stars, but only 45 are potentially habitable. Using 6.3 Astra, I found a candidate Earth-sized exoplanet in the habitable zone hidden in public telescope data.
 
-(2/4) The candidate is in the star system TIC 38515255, about 196 light-years away. It lies in the constellation Reticulum, in the southern sky. The host star is a late-K orange dwarf.
+The candidate is in the star system TIC 38515255, about 196 light-years away. It lies in the constellation Reticulum, in the southern sky. The host star is a late-K orange dwarf.
 
-(3/4) The candidate would orbit its star roughly every 142.79 days. Assuming the transit is undiluted, we predict a radius of 1.36–1.37 times Earth's. It would receive about half as much sunlight as Earth. That would put it in the habitable zone, where liquid water could exist.
+The candidate would orbit its star roughly every 142.79 days. Assuming the transit is undiluted, we predict a radius of 1.36–1.37 times Earth's. It would receive about half as much sunlight as Earth. That would put it in the habitable zone, where liquid water could exist.
 
-(4/4) We put together different kinds of evidence and tests: the transit signal, difference imaging, stellar motion, individual events, search and null trials, and archival sky images. This is a planet candidate, and we're setting up more checks for later on.
+We put together different kinds of evidence and tests: the transit signal, difference imaging, stellar motion, individual events, search and null trials, and archival sky images. This is a planet candidate, and we're setting up more checks for later on.
 
 ## Methods
 
