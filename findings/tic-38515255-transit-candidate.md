@@ -25,11 +25,23 @@ We found a potential habitable planet candidate around TIC 38515255. A repeating
 ## Introduction
 Astronomers have found thousands of planets around other stars, but only 45 are potentially habitable. Using 6.3 Astra, I found a candidate Earth-sized exoplanet in the habitable zone hidden in public telescope data.
 
+![Candidate system, orbit and size comparison](https://pbs.twimg.com/media/HZxvPviWQAA4y9h?format=jpg&name=medium)
+
+
 The candidate is in the star system TIC 38515255, about 196 light-years away. It lies in the constellation Reticulum, in the southern sky. The host star is a late-K orange dwarf.
+
+![Host star and its location in Reticulum](https://pbs.twimg.com/media/HZxwHghWAAAPV4i?format=jpg&name=medium)
+
 
 The candidate would orbit its star roughly every 142.79 days. Assuming the transit is undiluted, we predict a radius of 1.36–1.37 times Earth's. It would receive about half as much sunlight as Earth. That would put it in the habitable zone, where liquid water could exist.
 
+![Candidate orbit and habitable zone](https://pbs.twimg.com/media/HZxwMr8WEAA8T7w?format=jpg&name=medium)
+
+
 We put together different kinds of evidence and tests: the transit signal, difference imaging, stellar motion, individual events, search and null trials, and archival sky images. This is a planet candidate, and we're setting up more checks for later on.
+
+![Overview of the evidence and tests](https://pbs.twimg.com/media/HZxwRe6W0AAXvwj?format=jpg&name=medium)
+
 
 ## Methods
 
